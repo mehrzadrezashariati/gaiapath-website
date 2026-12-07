@@ -752,3 +752,5 @@ h2{font-size:clamp(40px,6.4vw,100px);line-height:1.02}
 /* No automatic hyphenation in headings (2026-11-13): words stay whole */
 h1,h2,h3,h4,.legal h1,.legal h2{hyphens:manual!important;-webkit-hyphens:manual!important;overflow-wrap:normal;word-break:normal}
 @media(max-width:380px){h2{font-size:32px!important}.legal h2{font-size:1.6rem!important}.editorial-profile h2{font-size:24px!important}.service-card h3{font-size:22px}.legal h1{font-size:1.75rem!important}}
+
+.demo-deep{display:flex;width:fit-content;align-items:center;gap:6px;margin:-4px 0 16px;font-weight:700;font-size:15px;color:#9a7420;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px}.demo-deep:hover{color:#11273b}
